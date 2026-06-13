@@ -1,0 +1,1 @@
+extension Strings on String {}

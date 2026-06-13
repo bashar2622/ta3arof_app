@@ -1,0 +1,87 @@
+# =============================================================================
+# 📱 MULTI-REPO GLOBAL GITIGNORE (FLUTTER FRONT-END & LARAVEL BACK-END)
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 🌟 GLOBAL & IDEs CONFIGURATIONS
+# -----------------------------------------------------------------------------
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+Thumbs.db
+
+# IntelliJ / Android Studio / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+
+# -----------------------------------------------------------------------------
+# 🚀 FLUTTER / DART (FRONT_END) KEYS & CACHE
+# -----------------------------------------------------------------------------
+**/front_end/.dart_tool/
+**/front_end/.flutter-plugins
+**/front_end/.flutter-plugins-dependencies
+**/front_end/.pub-cache/
+**/front_end/.pub/
+**/front_end/build/
+**/front_end/doc/api/
+**/front_end/ios/Flutter/.last_build_id
+
+# Flutter Native Build Artifacts
+**/front_end/android/app/debug
+**/front_end/android/app/profile
+**/front_end/android/app/release
+**/front_end/app.*.symbols
+**/front_end/app.*.map.json
+
+# Flutter Secrets & Certificates (Crucial Privacy)
+**/front_end/lib/core/secrets.dart
+**/front_end/ios/Runner/GoogleService-Info.plist
+**/front_end/android/app/google-services.json
+
+# -----------------------------------------------------------------------------
+# 🌐 LARAVEL / PHP (BACK_END) KEYS & DEPENDENCIES
+# -----------------------------------------------------------------------------
+**/back_end/vendor/
+**/back_end/node_modules/
+**/back_end/.bootstrap/cache/
+**/back_end/.phpunit.result.cache
+**/back_end/.phpunit.cache
+**/back_end/migrate_working_dir/
+
+# Laravel Public Compiled Assets
+**/back_end/public/build/
+**/back_end/public/hot/
+**/back_end/public/storage/
+
+# Laravel Storage & Logs Exceptions
+**/back_end/storage/*.key
+**/back_end/storage/pail/
+**/back_end/storage/app/firebase-credentials.json
+
+# Laravel Package & Server Configurations
+**/back_end/auth.json
+**/back_end/.phpactor.json
+**/back_end/Homestead.json
+**/back_end/Homestead.yaml
+
+# -----------------------------------------------------------------------------
+# 🔒 ENVIRONMENT VARIABLES (NEVER UPLOAD TO GITHUB!)
+# -----------------------------------------------------------------------------
+.env
+.env*
+**/.env
+**/.env*
