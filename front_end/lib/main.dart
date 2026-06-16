@@ -42,13 +42,11 @@ void main() {
       FirebaseMessaging.onMessageOpenedApp.listen((RemoteMessage message) {
         Logger().i("تم فتح التطبيق من إشعار: ${message.data}");
         Logger().i(message.data);
-        Logger().i('11111111111');
         //sl<GlobalContext>().currentContext!.push(AppScreensKeys.notifications);
       });
       RemoteMessage? initialMessage = await FirebaseMessaging.instance
           .getInitialMessage();
       if (initialMessage != null) {
-        Logger().i('22222222222222222222222');
         sl<GlobalContext>().currentContext!.push(AppScreensKeys.notifications);
       }
       AdMobileService.init();
@@ -60,91 +58,3 @@ void main() {
     },
   );
 }
-
-// import 'package:flutter/material.dart';
-
-// // =========================================================================
-// // 5. طبقة الـ UI بـ Flutter (تستقبل خدماتها جاهزة ومحقونة بالكامل من الخارج)
-// // =========================================================================
-// void main() {
-//   // 3. تمرير الخدمة جاهزة للشاشة عبر الـ Constructor
-//   runApp(MyApp());
-// }
-
-// class MyApp extends StatelessWidget {
-//   const MyApp({super.key});
-
-//   @override
-//   Widget build(BuildContext context) {
-//     return MaterialApp(
-//       home: Scaffold(
-//         body: Center(
-//           child: Column(
-//             mainAxisAlignment: MainAxisAlignment.center,
-//             children: [
-//               ElevatedButton(
-//                 onPressed: () {
-//                   final obj1 = Without();
-//                   final obj2 = Without();
-
-//                   obj1.increment();
-//                   obj2.increment();
-
-//                   print("Without Singleton");
-//                   print("obj1 counter = ${obj1.counter}");
-//                   print("obj2 counter = ${obj2.counter}");
-//                   print("obj1 hash = ${obj1.hashCode}");
-//                   print("obj2 hash = ${obj2.hashCode}");
-//                 },
-//                 child: const Text('Without Singleton'),
-//               ),
-
-//               const SizedBox(height: 20),
-
-//               ElevatedButton(
-//                 onPressed: () {
-//                   final obj1 = WithSingleton();
-//                   final obj2 = WithSingleton();
-
-//                   obj1.increment();
-//                   obj2.increment();
-
-//                   print("With Singleton");
-//                   print("obj1 counter = ${obj1.counter}");
-//                   print("obj2 counter = ${obj2.counter}");
-//                   print("obj1 hash = ${obj1.hashCode}");
-//                   print("obj2 hash = ${obj2.hashCode}");
-//                 },
-//                 child: const Text('With Singleton'),
-//               ),
-//             ],
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }
-
-// class Without {
-//   int counter = 0;
-
-//   void increment() {
-//     counter++;
-//   }
-// }
-
-// class WithSingleton {
-//   static final WithSingleton _instance = WithSingleton._internal();
-
-//   factory WithSingleton() {
-//     return _instance;
-//   }
-
-//   WithSingleton._internal();
-
-//   int counter = 0;
-
-//   void increment() {
-//     counter++;
-//   }
-// }
