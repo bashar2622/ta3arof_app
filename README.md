@@ -79,6 +79,15 @@ Authentication: Laravel Sanctuam for secure, token-based API authentication guar
 
 Push Services: Firebase Admin SDK for managing remote notification payloads.
 
+Architecture & Code Quality:
+
+Implemented Clean Architecture combined with a Feature-Driven Approach in Flutter to ensure highly maintainable, scalable, and testable code.
+
+Adhered strictly to SOLID Principles, decoupling business logic from UI using the MVVM pattern with Bloc state management.
+
+Designed the Laravel backend utilizing the Service Layer and Repository Pattern to thin out controllers and isolate database dependencies.
+
+
 📝 Coding Guidelines & Best Practices
 Feature-First Rule: Every new frontend capability must be added inside the features/ directory and partitioned into data, domain, and presentation layers.
 
